@@ -1,0 +1,1 @@
+Vladimir Kiselev gives a very good explanation: https://github.com/wikiselev/bioinformatics-algorithms/wiki/Kmer-expected-number-of-occurrences-in-a-DNA-string
